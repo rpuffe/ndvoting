@@ -1,0 +1,74 @@
+[
+  {
+    "precinct_id": "47124001",
+    "valid": true,
+    "reason": "has_ballot_data",
+    "candidates_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47124001&ptlPKID=&ptlhPKID=&tab=Candidates",
+    "contests_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47124001&ptlPKID=&ptlhPKID=&tab=Contests",
+    "candidates_size": 181956,
+    "contests_size": 138311
+  },
+  {
+    "precinct_id": "47124004",
+    "valid": true,
+    "reason": "has_ballot_data",
+    "candidates_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47124004&ptlPKID=&ptlhPKID=&tab=Candidates",
+    "contests_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47124004&ptlPKID=&ptlhPKID=&tab=Contests",
+    "candidates_size": 179191,
+    "contests_size": 138095
+  },
+  {
+    "precinct_id": "47125001",
+    "valid": true,
+    "reason": "has_ballot_data",
+    "candidates_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47125001&ptlPKID=&ptlhPKID=&tab=Candidates",
+    "contests_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47125001&ptlPKID=&ptlhPKID=&tab=Contests",
+    "candidates_size": 195747,
+    "contests_size": 141079
+  },
+  {
+    "precinct_id": "47291005",
+    "valid": true,
+    "reason": "has_ballot_data",
+    "candidates_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47291005&ptlPKID=&ptlhPKID=&tab=Candidates",
+    "contests_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47291005&ptlPKID=&ptlhPKID=&tab=Contests",
+    "candidates_size": 189135,
+    "contests_size": 143846
+  },
+  {
+    "precinct_id": "47291006",
+    "valid": true,
+    "reason": "has_ballot_data",
+    "candidates_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47291006&ptlPKID=&ptlhPKID=&tab=Candidates",
+    "contests_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47291006&ptlPKID=&ptlhPKID=&tab=Contests",
+    "candidates_size": 197720,
+    "contests_size": 145320
+  },
+  {
+    "precinct_id": "47292001",
+    "valid": true,
+    "reason": "has_ballot_data",
+    "candidates_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47292001&ptlPKID=&ptlhPKID=&tab=Candidates",
+    "contests_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47292001&ptlPKID=&ptlhPKID=&tab=Contests",
+    "candidates_size": 188954,
+    "contests_size": 139159
+  },
+  {
+    "precinct_id": "47292008",
+    "valid": true,
+    "reason": "has_ballot_data",
+    "candidates_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47292008&ptlPKID=&ptlhPKID=&tab=Candidates",
+    "contests_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47292008&ptlPKID=&ptlhPKID=&tab=Contests",
+    "candidates_size": 184041,
+    "contests_size": 138753
+  },
+  {
+    "precinct_id": "47293001",
+    "valid": true,
+    "reason": "has_ballot_data",
+    "candidates_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47293001&ptlPKID=&ptlhPKID=&tab=Candidates",
+    "contests_url": "https://vip.sos.nd.gov/WhereToVoteDetail.aspx?ID=&part=47293001&ptlPKID=&ptlhPKID=&tab=Contests",
+    "candidates_size": 202745,
+    "contests_size": 141927
+  }
+]

@@ -1,0 +1,5852 @@
+[
+  {
+    "precinct_id": "01390101",
+    "county": "Adams",
+    "county_number": "01",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "01390102",
+    "county": "Adams",
+    "county_number": "01",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "01390103",
+    "county": "Adams",
+    "county_number": "01",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "01390104",
+    "county": "Adams",
+    "county_number": "01",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "01390105",
+    "county": "Adams",
+    "county_number": "01",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "01390106",
+    "county": "Adams",
+    "county_number": "01",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "02240101",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240201",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240301",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240401",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240501",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240601",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240602",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240603",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240604",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240605",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240701",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240702",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240801",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240802",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240901",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02240902",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241001",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241101",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241102",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241103",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241104",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241105",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241201",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241202",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241301",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241302",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241303",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241401",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241402",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241501",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "02241502",
+    "county": "Barnes",
+    "county_number": "02",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "03090101",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "03090102",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "03090103",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "03090104",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "03090201",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "03090202",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "03090301",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "03090302",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "03090401",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "03090501",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "03090502",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "03090503",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "03140101",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "03140102",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "03140103",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "03140201",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "03140202",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "03140301",
+    "county": "Benson",
+    "county_number": "03",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "04390101",
+    "county": "Billings",
+    "county_number": "04",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "04390102",
+    "county": "Billings",
+    "county_number": "04",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "04390103",
+    "county": "Billings",
+    "county_number": "04",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "04390201",
+    "county": "Billings",
+    "county_number": "04",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "04390301",
+    "county": "Billings",
+    "county_number": "04",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "05060101",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060102",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060103",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060104",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060105",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060106",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060107",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060108",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060201",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060202",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060301",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060302",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060401",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060402",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060403",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060404",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060405",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060406",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060407",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060408",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060409",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060410",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060411",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060412",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060413",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060414",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060415",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060501",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060502",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060503",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060504",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060505",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060506",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060507",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060508",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060509",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060510",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060511",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060512",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "05060513",
+    "county": "Bottineau",
+    "county_number": "05",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "06390101",
+    "county": "Bowman",
+    "county_number": "06",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "06390201",
+    "county": "Bowman",
+    "county_number": "06",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "06390301",
+    "county": "Bowman",
+    "county_number": "06",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "06390302",
+    "county": "Bowman",
+    "county_number": "06",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "06390303",
+    "county": "Bowman",
+    "county_number": "06",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "06390401",
+    "county": "Bowman",
+    "county_number": "06",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "06390402",
+    "county": "Bowman",
+    "county_number": "06",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "06390403",
+    "county": "Bowman",
+    "county_number": "06",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "07020101",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "07020102",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "07020201",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "07020202",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "07020203",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "07020301",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "07020302",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "07020401",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "07020402",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "07020501",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "07020502",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "07020601",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "07020602",
+    "county": "Burke",
+    "county_number": "07",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "08070101",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "07"
+  },
+  {
+    "precinct_id": "08070201",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "07"
+  },
+  {
+    "precinct_id": "08070301",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "07"
+  },
+  {
+    "precinct_id": "08070401",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "07"
+  },
+  {
+    "precinct_id": "08070501",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "07"
+  },
+  {
+    "precinct_id": "08080101",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "08080102",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "08080201",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "08080202",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "08080301",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "08080401",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "08080402",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "08080501",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "08080601",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "08300101",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "30"
+  },
+  {
+    "precinct_id": "08300102",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "30"
+  },
+  {
+    "precinct_id": "08300201",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "30"
+  },
+  {
+    "precinct_id": "08300301",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "30"
+  },
+  {
+    "precinct_id": "08300401",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "30"
+  },
+  {
+    "precinct_id": "08300402",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "30"
+  },
+  {
+    "precinct_id": "08320101",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "32"
+  },
+  {
+    "precinct_id": "08320201",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "32"
+  },
+  {
+    "precinct_id": "08320301",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "32"
+  },
+  {
+    "precinct_id": "08320401",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "32"
+  },
+  {
+    "precinct_id": "08350101",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "35"
+  },
+  {
+    "precinct_id": "08350201",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "35"
+  },
+  {
+    "precinct_id": "08350301",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "35"
+  },
+  {
+    "precinct_id": "08350401",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "35"
+  },
+  {
+    "precinct_id": "08470101",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "47"
+  },
+  {
+    "precinct_id": "08470201",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "47"
+  },
+  {
+    "precinct_id": "08470301",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "47"
+  },
+  {
+    "precinct_id": "08470302",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "47"
+  },
+  {
+    "precinct_id": "08470401",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "47"
+  },
+  {
+    "precinct_id": "08470402",
+    "county": "Burleigh",
+    "county_number": "08",
+    "legislative_district": "47"
+  },
+  {
+    "precinct_id": "09100101",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "10"
+  },
+  {
+    "precinct_id": "09100201",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "10"
+  },
+  {
+    "precinct_id": "09100301",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "10"
+  },
+  {
+    "precinct_id": "09100302",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "10"
+  },
+  {
+    "precinct_id": "09110101",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "11"
+  },
+  {
+    "precinct_id": "09110102",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "11"
+  },
+  {
+    "precinct_id": "09110201",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "11"
+  },
+  {
+    "precinct_id": "09130101",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "13"
+  },
+  {
+    "precinct_id": "09130102",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "13"
+  },
+  {
+    "precinct_id": "09130201",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "13"
+  },
+  {
+    "precinct_id": "09130301",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "13"
+  },
+  {
+    "precinct_id": "09160101",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "16"
+  },
+  {
+    "precinct_id": "09160102",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "16"
+  },
+  {
+    "precinct_id": "09160201",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "16"
+  },
+  {
+    "precinct_id": "09210101",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "21"
+  },
+  {
+    "precinct_id": "09210102",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "21"
+  },
+  {
+    "precinct_id": "09210103",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "21"
+  },
+  {
+    "precinct_id": "09210201",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "21"
+  },
+  {
+    "precinct_id": "09220101",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220102",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220103",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220104",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220105",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220106",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220107",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220201",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220202",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220203",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220204",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220205",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220206",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220207",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220208",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220301",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220302",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220303",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220304",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220401",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220402",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220403",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220404",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220405",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220406",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220407",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220501",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220502",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220601",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220602",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220603",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220604",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220605",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220606",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220607",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220608",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220609",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220610",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220701",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220702",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220703",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220704",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220705",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09220706",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "22"
+  },
+  {
+    "precinct_id": "09270101",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09270201",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09270202",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09270203",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09270204",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09270205",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09270206",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09270301",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09270302",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09270303",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09270304",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09270305",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09270306",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "27"
+  },
+  {
+    "precinct_id": "09410101",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "41"
+  },
+  {
+    "precinct_id": "09410201",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "41"
+  },
+  {
+    "precinct_id": "09410202",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "41"
+  },
+  {
+    "precinct_id": "09410203",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "41"
+  },
+  {
+    "precinct_id": "09440101",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "44"
+  },
+  {
+    "precinct_id": "09440201",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "44"
+  },
+  {
+    "precinct_id": "09450101",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450102",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450201",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450202",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450203",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450204",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450205",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450301",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450302",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450303",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450304",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450305",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450306",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450307",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450308",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450309",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450401",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450402",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450403",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450404",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09450405",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "45"
+  },
+  {
+    "precinct_id": "09460101",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "46"
+  },
+  {
+    "precinct_id": "09460201",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "46"
+  },
+  {
+    "precinct_id": "09460301",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "46"
+  },
+  {
+    "precinct_id": "09460401",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "46"
+  },
+  {
+    "precinct_id": "09460402",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "46"
+  },
+  {
+    "precinct_id": "09460403",
+    "county": "Cass",
+    "county_number": "09",
+    "legislative_district": "46"
+  },
+  {
+    "precinct_id": "10150101",
+    "county": "Cavalier",
+    "county_number": "10",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "10150201",
+    "county": "Cavalier",
+    "county_number": "10",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "10150202",
+    "county": "Cavalier",
+    "county_number": "10",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "10190301",
+    "county": "Cavalier",
+    "county_number": "10",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "11280101",
+    "county": "Dickey",
+    "county_number": "11",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "11280102",
+    "county": "Dickey",
+    "county_number": "11",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "11280103",
+    "county": "Dickey",
+    "county_number": "11",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "11280104",
+    "county": "Dickey",
+    "county_number": "11",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "11280105",
+    "county": "Dickey",
+    "county_number": "11",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "11280106",
+    "county": "Dickey",
+    "county_number": "11",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "11280107",
+    "county": "Dickey",
+    "county_number": "11",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "11280108",
+    "county": "Dickey",
+    "county_number": "11",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "12020101",
+    "county": "Divide",
+    "county_number": "12",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "12020201",
+    "county": "Divide",
+    "county_number": "12",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "12020202",
+    "county": "Divide",
+    "county_number": "12",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "12020203",
+    "county": "Divide",
+    "county_number": "12",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "12020301",
+    "county": "Divide",
+    "county_number": "12",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "12020302",
+    "county": "Divide",
+    "county_number": "12",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "12020401",
+    "county": "Divide",
+    "county_number": "12",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "12020402",
+    "county": "Divide",
+    "county_number": "12",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "13040101",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "13040102",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "13260101",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260102",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260103",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260104",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260105",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260106",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260107",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260108",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260201",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260202",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260203",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260302",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260303",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260401",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260501",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260602",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13260603",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "13360102",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "13360103",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "13390101",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "13390102",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "13390103",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "13390104",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "13390201",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "13390202",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "13390203",
+    "county": "Dunn",
+    "county_number": "13",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "14090301",
+    "county": "Eddy",
+    "county_number": "14",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "14140101",
+    "county": "Eddy",
+    "county_number": "14",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "14140201",
+    "county": "Eddy",
+    "county_number": "14",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "15080101",
+    "county": "Emmons",
+    "county_number": "15",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "15080102",
+    "county": "Emmons",
+    "county_number": "15",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "15080103",
+    "county": "Emmons",
+    "county_number": "15",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "15080201",
+    "county": "Emmons",
+    "county_number": "15",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "15080202",
+    "county": "Emmons",
+    "county_number": "15",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "15080203",
+    "county": "Emmons",
+    "county_number": "15",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "15080301",
+    "county": "Emmons",
+    "county_number": "15",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "15080302",
+    "county": "Emmons",
+    "county_number": "15",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "15080401",
+    "county": "Emmons",
+    "county_number": "15",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "15080402",
+    "county": "Emmons",
+    "county_number": "15",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "15080501",
+    "county": "Emmons",
+    "county_number": "15",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "15080502",
+    "county": "Emmons",
+    "county_number": "15",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "16290101",
+    "county": "Foster",
+    "county_number": "16",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "16290102",
+    "county": "Foster",
+    "county_number": "16",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "16290103",
+    "county": "Foster",
+    "county_number": "16",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "16290104",
+    "county": "Foster",
+    "county_number": "16",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "16290105",
+    "county": "Foster",
+    "county_number": "16",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "16290106",
+    "county": "Foster",
+    "county_number": "16",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "16290107",
+    "county": "Foster",
+    "county_number": "16",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "16290108",
+    "county": "Foster",
+    "county_number": "16",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "16290109",
+    "county": "Foster",
+    "county_number": "16",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "16290110",
+    "county": "Foster",
+    "county_number": "16",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "17390101",
+    "county": "Golden Valley",
+    "county_number": "17",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "17390102",
+    "county": "Golden Valley",
+    "county_number": "17",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "17390103",
+    "county": "Golden Valley",
+    "county_number": "17",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "17390104",
+    "county": "Golden Valley",
+    "county_number": "17",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "17390105",
+    "county": "Golden Valley",
+    "county_number": "17",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "18170101",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "17"
+  },
+  {
+    "precinct_id": "18170102",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "17"
+  },
+  {
+    "precinct_id": "18170201",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "17"
+  },
+  {
+    "precinct_id": "18170301",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "17"
+  },
+  {
+    "precinct_id": "18170401",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "17"
+  },
+  {
+    "precinct_id": "18180501",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "18"
+  },
+  {
+    "precinct_id": "18180502",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "18"
+  },
+  {
+    "precinct_id": "18180503",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "18"
+  },
+  {
+    "precinct_id": "18180701",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "18"
+  },
+  {
+    "precinct_id": "18180801",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "18"
+  },
+  {
+    "precinct_id": "18180901",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "18"
+  },
+  {
+    "precinct_id": "18201001",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201002",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201003",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201101",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201102",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201103",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201104",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201105",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201201",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201301",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201302",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201401",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201402",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201501",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201502",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201503",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18201504",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "18420601",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "42"
+  },
+  {
+    "precinct_id": "18421601",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "42"
+  },
+  {
+    "precinct_id": "18421602",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "42"
+  },
+  {
+    "precinct_id": "18421701",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "42"
+  },
+  {
+    "precinct_id": "18431801",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "43"
+  },
+  {
+    "precinct_id": "18431901",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "43"
+  },
+  {
+    "precinct_id": "18431902",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "43"
+  },
+  {
+    "precinct_id": "18432001",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "43"
+  },
+  {
+    "precinct_id": "18432002",
+    "county": "Grand Forks",
+    "county_number": "18",
+    "legislative_district": "43"
+  },
+  {
+    "precinct_id": "19310101",
+    "county": "Grant",
+    "county_number": "19",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "19310102",
+    "county": "Grant",
+    "county_number": "19",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "19310103",
+    "county": "Grant",
+    "county_number": "19",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "19310104",
+    "county": "Grant",
+    "county_number": "19",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "19310105",
+    "county": "Grant",
+    "county_number": "19",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "19310106",
+    "county": "Grant",
+    "county_number": "19",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "19310201",
+    "county": "Grant",
+    "county_number": "19",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "19310301",
+    "county": "Grant",
+    "county_number": "19",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "19310401",
+    "county": "Grant",
+    "county_number": "19",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "19310501",
+    "county": "Grant",
+    "county_number": "19",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "20290101",
+    "county": "Griggs",
+    "county_number": "20",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "20290102",
+    "county": "Griggs",
+    "county_number": "20",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "20290201",
+    "county": "Griggs",
+    "county_number": "20",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "20290301",
+    "county": "Griggs",
+    "county_number": "20",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "20290401",
+    "county": "Griggs",
+    "county_number": "20",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "20290402",
+    "county": "Griggs",
+    "county_number": "20",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "20290403",
+    "county": "Griggs",
+    "county_number": "20",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "20290501",
+    "county": "Griggs",
+    "county_number": "20",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "20290502",
+    "county": "Griggs",
+    "county_number": "20",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "21310101",
+    "county": "Hettinger",
+    "county_number": "21",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "21310102",
+    "county": "Hettinger",
+    "county_number": "21",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "21310103",
+    "county": "Hettinger",
+    "county_number": "21",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "21390101",
+    "county": "Hettinger",
+    "county_number": "21",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "21390102",
+    "county": "Hettinger",
+    "county_number": "21",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "22140101",
+    "county": "Kidder",
+    "county_number": "22",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "22140102",
+    "county": "Kidder",
+    "county_number": "22",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "22140201",
+    "county": "Kidder",
+    "county_number": "22",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "22140202",
+    "county": "Kidder",
+    "county_number": "22",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "22140301",
+    "county": "Kidder",
+    "county_number": "22",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "22140302",
+    "county": "Kidder",
+    "county_number": "22",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "22140401",
+    "county": "Kidder",
+    "county_number": "22",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "22140402",
+    "county": "Kidder",
+    "county_number": "22",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "22140501",
+    "county": "Kidder",
+    "county_number": "22",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "22140502",
+    "county": "Kidder",
+    "county_number": "22",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "22140601",
+    "county": "Kidder",
+    "county_number": "22",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "22140602",
+    "county": "Kidder",
+    "county_number": "22",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "23280101",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280102",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280103",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280201",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280202",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280203",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280204",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280205",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280206",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280301",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280302",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280303",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280304",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280405",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "23280406",
+    "county": "LaMoure",
+    "county_number": "23",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "24280101",
+    "county": "Logan",
+    "county_number": "24",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "24280201",
+    "county": "Logan",
+    "county_number": "24",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "24280301",
+    "county": "Logan",
+    "county_number": "24",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "24280302",
+    "county": "Logan",
+    "county_number": "24",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "24280401",
+    "county": "Logan",
+    "county_number": "24",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "24280402",
+    "county": "Logan",
+    "county_number": "24",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "24280501",
+    "county": "Logan",
+    "county_number": "24",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "24280502",
+    "county": "Logan",
+    "county_number": "24",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "25061601",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25061602",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25061603",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25061801",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25061802",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25061803",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25062701",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25062702",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25064101",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25064102",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25064701",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25064702",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25064703",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25064704",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25065501",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25065502",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25065801",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25065802",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25065803",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25066201",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "25066202",
+    "county": "McHenry",
+    "county_number": "25",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "26280101",
+    "county": "McIntosh",
+    "county_number": "26",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "26280201",
+    "county": "McIntosh",
+    "county_number": "26",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "26280202",
+    "county": "McIntosh",
+    "county_number": "26",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "26280203",
+    "county": "McIntosh",
+    "county_number": "26",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "26280301",
+    "county": "McIntosh",
+    "county_number": "26",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "26280302",
+    "county": "McIntosh",
+    "county_number": "26",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "26280303",
+    "county": "McIntosh",
+    "county_number": "26",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "26280401",
+    "county": "McIntosh",
+    "county_number": "26",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "26280501",
+    "county": "McIntosh",
+    "county_number": "26",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "26280601",
+    "county": "McIntosh",
+    "county_number": "26",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "26280602",
+    "county": "McIntosh",
+    "county_number": "26",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "27040101",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "27040102",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "27040201",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "27260201",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260202",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260203",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260204",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260205",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260206",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260207",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260208",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260209",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260301",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260401",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260402",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260501",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260502",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260503",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260504",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260601",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260602",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260701",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260702",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260801",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27260901",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27261101",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27261201",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "27261202",
+    "county": "McKenzie",
+    "county_number": "27",
+    "legislative_district": "26"
+  },
+  {
+    "precinct_id": "28040150",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "28040151",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "28040161",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "28040175",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "28040176",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "28040230",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "28040251",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "28040261",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "28040285",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "28060101",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060104",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060108",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060111",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060150",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060151",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060157",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060171",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060172",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060173",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060174",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060177",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060178",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060179",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060250",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28060251",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "28080182",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "08"
+  },
+  {
+    "precinct_id": "28330101",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "28330104",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "28330108",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "28330180",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "28330181",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "28330183",
+    "county": "McLean",
+    "county_number": "28",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29040102",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "29330101",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29330102",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29330103",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29330301",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29331301",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29331302",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29331303",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29331304",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29331401",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29331402",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29331403",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29331404",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29331601",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29331602",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29331603",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29331604",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29332001",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29332002",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29332003",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29332004",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29332101",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29332201",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29332301",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29332401",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29338101",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29338201",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "29338301",
+    "county": "Mercer",
+    "county_number": "29",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "30310501",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30311701",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30311702",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30311703",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30311801",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30311802",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30312001",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30312002",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30312301",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30312302",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30312401",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30312402",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30312403",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "30333201",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "30333202",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "30333203",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "30340101",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "34"
+  },
+  {
+    "precinct_id": "30340102",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "34"
+  },
+  {
+    "precinct_id": "30340201",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "34"
+  },
+  {
+    "precinct_id": "30340202",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "34"
+  },
+  {
+    "precinct_id": "30340301",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "34"
+  },
+  {
+    "precinct_id": "30340401",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "34"
+  },
+  {
+    "precinct_id": "30340601",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "34"
+  },
+  {
+    "precinct_id": "30340801",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "34"
+  },
+  {
+    "precinct_id": "30363301",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "30363302",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "30363401",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "30363402",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "30363601",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "30363602",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "30363801",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "30363802",
+    "county": "Morton",
+    "county_number": "30",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "31020101",
+    "county": "Mountrail",
+    "county_number": "31",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "31020601",
+    "county": "Mountrail",
+    "county_number": "31",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "31020602",
+    "county": "Mountrail",
+    "county_number": "31",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "31020603",
+    "county": "Mountrail",
+    "county_number": "31",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "31040201",
+    "county": "Mountrail",
+    "county_number": "31",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "31040301",
+    "county": "Mountrail",
+    "county_number": "31",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "31040401",
+    "county": "Mountrail",
+    "county_number": "31",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "31040402",
+    "county": "Mountrail",
+    "county_number": "31",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "31040403",
+    "county": "Mountrail",
+    "county_number": "31",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "31040404",
+    "county": "Mountrail",
+    "county_number": "31",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "31040501",
+    "county": "Mountrail",
+    "county_number": "31",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "32290101",
+    "county": "Nelson",
+    "county_number": "32",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "32290102",
+    "county": "Nelson",
+    "county_number": "32",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "32290103",
+    "county": "Nelson",
+    "county_number": "32",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "32290104",
+    "county": "Nelson",
+    "county_number": "32",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "32290105",
+    "county": "Nelson",
+    "county_number": "32",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "32290106",
+    "county": "Nelson",
+    "county_number": "32",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "32290107",
+    "county": "Nelson",
+    "county_number": "32",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "32290108",
+    "county": "Nelson",
+    "county_number": "32",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "32290109",
+    "county": "Nelson",
+    "county_number": "32",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "32290110",
+    "county": "Nelson",
+    "county_number": "32",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "33330101",
+    "county": "Oliver",
+    "county_number": "33",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "33330102",
+    "county": "Oliver",
+    "county_number": "33",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "33330103",
+    "county": "Oliver",
+    "county_number": "33",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "33330104",
+    "county": "Oliver",
+    "county_number": "33",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "33330105",
+    "county": "Oliver",
+    "county_number": "33",
+    "legislative_district": "33"
+  },
+  {
+    "precinct_id": "34190101",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190102",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190103",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190104",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190105",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190201",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190202",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190301",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190302",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190303",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190304",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190401",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190402",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190501",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190502",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190601",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "34190602",
+    "county": "Pembina",
+    "county_number": "34",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "35090901",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "35140101",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140102",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140103",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140201",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140301",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140302",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140401",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140402",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140501",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140601",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140602",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140701",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140801",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "35140802",
+    "county": "Pierce",
+    "county_number": "35",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "36090501",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "36090502",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "36150101",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "36150201",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "36150202",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "36150301",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "36150302",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "36150303",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "36150304",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "36150401",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "36150402",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "36150403",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "36150404",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "36150405",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "36150406",
+    "county": "Ramsey",
+    "county_number": "36",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "37240101",
+    "county": "Ransom",
+    "county_number": "37",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "37240102",
+    "county": "Ransom",
+    "county_number": "37",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "37240103",
+    "county": "Ransom",
+    "county_number": "37",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "37240104",
+    "county": "Ransom",
+    "county_number": "37",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "37240105",
+    "county": "Ransom",
+    "county_number": "37",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "37240106",
+    "county": "Ransom",
+    "county_number": "37",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "37240107",
+    "county": "Ransom",
+    "county_number": "37",
+    "legislative_district": "24"
+  },
+  {
+    "precinct_id": "38060101",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38060102",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38060201",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38060202",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38060301",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38060302",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38060303",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38060304",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38060305",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38060306",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38060401",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38060501",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38060502",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38061101",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38061102",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38061103",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38061104",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38061201",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38061202",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38061301",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38061302",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "38061303",
+    "county": "Renville",
+    "county_number": "38",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "39250201",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39250202",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39250801",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39250802",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39250803",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39251801",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39251802",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39252801",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39252802",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39253701",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39253702",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39253703",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39253704",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39253705",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39253706",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39253707",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39253708",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39253801",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39253901",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39253902",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254101",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254201",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254202",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254203",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254401",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254402",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254403",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254404",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254501",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254503",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254601",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254602",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254701",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254801",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254802",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254803",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254804",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254901",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39254902",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39255101",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39255102",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39255201",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39255202",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39255301",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39255302",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39255303",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "39255401",
+    "county": "Richland",
+    "county_number": "39",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "40090101",
+    "county": "Rolette",
+    "county_number": "40",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "40090102",
+    "county": "Rolette",
+    "county_number": "40",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "40090201",
+    "county": "Rolette",
+    "county_number": "40",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "40090202",
+    "county": "Rolette",
+    "county_number": "40",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "40090203",
+    "county": "Rolette",
+    "county_number": "40",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "40090301",
+    "county": "Rolette",
+    "county_number": "40",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "40090401",
+    "county": "Rolette",
+    "county_number": "40",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "40090501",
+    "county": "Rolette",
+    "county_number": "40",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "40090502",
+    "county": "Rolette",
+    "county_number": "40",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "40090503",
+    "county": "Rolette",
+    "county_number": "40",
+    "legislative_district": "09"
+  },
+  {
+    "precinct_id": "41250201",
+    "county": "Sargent",
+    "county_number": "41",
+    "legislative_district": "25"
+  },
+  {
+    "precinct_id": "41280101",
+    "county": "Sargent",
+    "county_number": "41",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "41280102",
+    "county": "Sargent",
+    "county_number": "41",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "41280103",
+    "county": "Sargent",
+    "county_number": "41",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "41280104",
+    "county": "Sargent",
+    "county_number": "41",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "41280105",
+    "county": "Sargent",
+    "county_number": "41",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "41280106",
+    "county": "Sargent",
+    "county_number": "41",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "41280107",
+    "county": "Sargent",
+    "county_number": "41",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "41280108",
+    "county": "Sargent",
+    "county_number": "41",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "41280109",
+    "county": "Sargent",
+    "county_number": "41",
+    "legislative_district": "28"
+  },
+  {
+    "precinct_id": "42140101",
+    "county": "Sheridan",
+    "county_number": "42",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "42140102",
+    "county": "Sheridan",
+    "county_number": "42",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "42140103",
+    "county": "Sheridan",
+    "county_number": "42",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "42140104",
+    "county": "Sheridan",
+    "county_number": "42",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "42140105",
+    "county": "Sheridan",
+    "county_number": "42",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "42140106",
+    "county": "Sheridan",
+    "county_number": "42",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "43310101",
+    "county": "Sioux",
+    "county_number": "43",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "43310102",
+    "county": "Sioux",
+    "county_number": "43",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "43310103",
+    "county": "Sioux",
+    "county_number": "43",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "43310201",
+    "county": "Sioux",
+    "county_number": "43",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "43310202",
+    "county": "Sioux",
+    "county_number": "43",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "43310301",
+    "county": "Sioux",
+    "county_number": "43",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "43310302",
+    "county": "Sioux",
+    "county_number": "43",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "43310303",
+    "county": "Sioux",
+    "county_number": "43",
+    "legislative_district": "31"
+  },
+  {
+    "precinct_id": "44390101",
+    "county": "Slope",
+    "county_number": "44",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "44390102",
+    "county": "Slope",
+    "county_number": "44",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "44390103",
+    "county": "Slope",
+    "county_number": "44",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "44390201",
+    "county": "Slope",
+    "county_number": "44",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "44390202",
+    "county": "Slope",
+    "county_number": "44",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "44390203",
+    "county": "Slope",
+    "county_number": "44",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "44390204",
+    "county": "Slope",
+    "county_number": "44",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "44390301",
+    "county": "Slope",
+    "county_number": "44",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "44390302",
+    "county": "Slope",
+    "county_number": "44",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "44390303",
+    "county": "Slope",
+    "county_number": "44",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "45360101",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360102",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360103",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360201",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360202",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360203",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360204",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360205",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360301",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360302",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360303",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360304",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360401",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45360402",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "36"
+  },
+  {
+    "precinct_id": "45370101",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "37"
+  },
+  {
+    "precinct_id": "45370102",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "37"
+  },
+  {
+    "precinct_id": "45390101",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "45390102",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "45390103",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "45390104",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "45390105",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "45390201",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "45390202",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "45390203",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "45390301",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "45390302",
+    "county": "Stark",
+    "county_number": "45",
+    "legislative_district": "39"
+  },
+  {
+    "precinct_id": "46290101",
+    "county": "Steele",
+    "county_number": "46",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "46290201",
+    "county": "Steele",
+    "county_number": "46",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "46290202",
+    "county": "Steele",
+    "county_number": "46",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "46290301",
+    "county": "Steele",
+    "county_number": "46",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "46290302",
+    "county": "Steele",
+    "county_number": "46",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "46290303",
+    "county": "Steele",
+    "county_number": "46",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "46290401",
+    "county": "Steele",
+    "county_number": "46",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "46290402",
+    "county": "Steele",
+    "county_number": "46",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "46290403",
+    "county": "Steele",
+    "county_number": "46",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "46290501",
+    "county": "Steele",
+    "county_number": "46",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "46290502",
+    "county": "Steele",
+    "county_number": "46",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "46290503",
+    "county": "Steele",
+    "county_number": "46",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47124001",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "12"
+  },
+  {
+    "precinct_id": "47124002",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "12"
+  },
+  {
+    "precinct_id": "47124003",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "12"
+  },
+  {
+    "precinct_id": "47124004",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "12"
+  },
+  {
+    "precinct_id": "47125001",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "12"
+  },
+  {
+    "precinct_id": "47126001",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "12"
+  },
+  {
+    "precinct_id": "47127001",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "12"
+  },
+  {
+    "precinct_id": "47128001",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "12"
+  },
+  {
+    "precinct_id": "47129001",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "12"
+  },
+  {
+    "precinct_id": "47291001",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47291002",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47291003",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47291004",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47291005",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47291006",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47291007",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47291008",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47292001",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47292002",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47292003",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47292004",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47292005",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47292006",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47292007",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47292008",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "47293001",
+    "county": "Stutsman",
+    "county_number": "47",
+    "legislative_district": "29"
+  },
+  {
+    "precinct_id": "48150101",
+    "county": "Towner",
+    "county_number": "48",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "48150102",
+    "county": "Towner",
+    "county_number": "48",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "48150201",
+    "county": "Towner",
+    "county_number": "48",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "48150202",
+    "county": "Towner",
+    "county_number": "48",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "48150203",
+    "county": "Towner",
+    "county_number": "48",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "48150301",
+    "county": "Towner",
+    "county_number": "48",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "48150302",
+    "county": "Towner",
+    "county_number": "48",
+    "legislative_district": "15"
+  },
+  {
+    "precinct_id": "49200101",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200102",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200201",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200202",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200203",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200204",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200301",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200401",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200402",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200501",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200502",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200503",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200601",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200602",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200603",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200701",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200702",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200703",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200801",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200802",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200803",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200901",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200902",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49200903",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49201001",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49201002",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49201101",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "49201201",
+    "county": "Traill",
+    "county_number": "49",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "50190201",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190202",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190203",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190204",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190205",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190206",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190207",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190208",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190209",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190210",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190211",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190212",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190213",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190214",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50190215",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "19"
+  },
+  {
+    "precinct_id": "50200101",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "50200102",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "50200103",
+    "county": "Walsh",
+    "county_number": "50",
+    "legislative_district": "20"
+  },
+  {
+    "precinct_id": "51030101",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "03"
+  },
+  {
+    "precinct_id": "51030102",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "03"
+  },
+  {
+    "precinct_id": "51030103",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "03"
+  },
+  {
+    "precinct_id": "51030201",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "03"
+  },
+  {
+    "precinct_id": "51030202",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "03"
+  },
+  {
+    "precinct_id": "51030301",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "03"
+  },
+  {
+    "precinct_id": "51030302",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "03"
+  },
+  {
+    "precinct_id": "51030303",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "03"
+  },
+  {
+    "precinct_id": "51030401",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "03"
+  },
+  {
+    "precinct_id": "51030402",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "03"
+  },
+  {
+    "precinct_id": "51040501",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51040502",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51040503",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51040601",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51040602",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51040603",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51040605",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51040606",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51040701",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51040801",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51040802",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51040803",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51040804",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "04"
+  },
+  {
+    "precinct_id": "51050901",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "05"
+  },
+  {
+    "precinct_id": "51050902",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "05"
+  },
+  {
+    "precinct_id": "51061001",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "51061002",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "51061003",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "06"
+  },
+  {
+    "precinct_id": "51381101",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "38"
+  },
+  {
+    "precinct_id": "51381102",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "38"
+  },
+  {
+    "precinct_id": "51381201",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "38"
+  },
+  {
+    "precinct_id": "51381202",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "38"
+  },
+  {
+    "precinct_id": "51381301",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "38"
+  },
+  {
+    "precinct_id": "51381302",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "38"
+  },
+  {
+    "precinct_id": "51381303",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "38"
+  },
+  {
+    "precinct_id": "51381305",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "38"
+  },
+  {
+    "precinct_id": "51381306",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "38"
+  },
+  {
+    "precinct_id": "51381401",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "38"
+  },
+  {
+    "precinct_id": "51381402",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "38"
+  },
+  {
+    "precinct_id": "51401501",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "40"
+  },
+  {
+    "precinct_id": "51401502",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "40"
+  },
+  {
+    "precinct_id": "51401503",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "40"
+  },
+  {
+    "precinct_id": "51401601",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "40"
+  },
+  {
+    "precinct_id": "51401602",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "40"
+  },
+  {
+    "precinct_id": "51401603",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "40"
+  },
+  {
+    "precinct_id": "51401604",
+    "county": "Ward",
+    "county_number": "51",
+    "legislative_district": "40"
+  },
+  {
+    "precinct_id": "52140101",
+    "county": "Wells",
+    "county_number": "52",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "52140102",
+    "county": "Wells",
+    "county_number": "52",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "52140103",
+    "county": "Wells",
+    "county_number": "52",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "52140104",
+    "county": "Wells",
+    "county_number": "52",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "52140105",
+    "county": "Wells",
+    "county_number": "52",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "52140106",
+    "county": "Wells",
+    "county_number": "52",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "52140107",
+    "county": "Wells",
+    "county_number": "52",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "52140108",
+    "county": "Wells",
+    "county_number": "52",
+    "legislative_district": "14"
+  },
+  {
+    "precinct_id": "53012101",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "01"
+  },
+  {
+    "precinct_id": "53012401",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "01"
+  },
+  {
+    "precinct_id": "53013101",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "01"
+  },
+  {
+    "precinct_id": "53014001",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "01"
+  },
+  {
+    "precinct_id": "53014101",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "01"
+  },
+  {
+    "precinct_id": "53015101",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "01"
+  },
+  {
+    "precinct_id": "53015601",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "01"
+  },
+  {
+    "precinct_id": "53022001",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "53025402",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "53026201",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "53026301",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "53026401",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "53026501",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "53026601",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "53026701",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "53026801",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "02"
+  },
+  {
+    "precinct_id": "53231301",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "23"
+  },
+  {
+    "precinct_id": "53232201",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "23"
+  },
+  {
+    "precinct_id": "53232301",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "23"
+  },
+  {
+    "precinct_id": "53233301",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "23"
+  },
+  {
+    "precinct_id": "53234301",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "23"
+  },
+  {
+    "precinct_id": "53235201",
+    "county": "Williams",
+    "county_number": "53",
+    "legislative_district": "23"
+  }
+]
