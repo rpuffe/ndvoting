@@ -283,12 +283,12 @@ async def main():
         json.dumps(all_results, indent=2), encoding="utf-8"
     )
 
-    print(f"\n=== Summary ===")
+    print("\n=== Summary ===")
     print(f"Unique precinct IDs discovered: {len(all_precinct_ids)}")
     print(f"Successfully fetched:           {len(valid_precincts)}")
     for vp in valid_precincts:
         print(f"  {vp['precinct_id']}  candidates={vp['candidates_html_size']:,}")
-    print(f"\nOutputs: valid_precincts.json, valid_precincts.csv, probe_results.json")
+    print("\nOutputs: valid_precincts.json, valid_precincts.csv, probe_results.json")
     print(f"Raw HTML: data/raw/precinct_*.html ({len(valid_precincts) * 2} files)")
 
 

@@ -138,7 +138,7 @@ def parse_markdown(path: Path):
 
 def load_sos(path: Path):
     df = pd.read_csv(path)
-    bm = df[df["is_ballot_measure"] == True].copy()
+    bm = df[df["is_ballot_measure"].eq(True)].copy()
     bm["candidates"] = bm["candidates"].fillna("")
     # Filter: drop statewide constitutional measures
     bm = bm[~bm["contest_name"].str.contains("Constitutional Measure", case=False, na=False)]

@@ -1,12 +1,14 @@
 """Generate a paste-ready markdown scaffold of SOS measures missing from the
 volunteer-collected doc, using the same formatting as the existing doc."""
-import json
 from pathlib import Path
 
-import pandas as pd
-
 from diff_ballot_measures import (
-    MD_PATH, CSV_PATH, build_sos_records, load_sos, match, parse_markdown,
+    CSV_PATH,
+    MD_PATH,
+    build_sos_records,
+    load_sos,
+    match,
+    parse_markdown,
 )
 
 OUT_PATH = Path(__file__).parent / "missing_measures_to_add.md"

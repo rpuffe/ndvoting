@@ -10,7 +10,6 @@ raw HTML for each.
 import asyncio
 import json
 import time
-from pathlib import Path
 
 from playwright.async_api import async_playwright
 
@@ -20,7 +19,7 @@ from all_precincts_discovery import (
     make_requests_session,
     probe_precinct_id,
 )
-from targeted_rediscover import download_raw_html, OUTPUT_FILE
+from targeted_rediscover import OUTPUT_FILE, download_raw_html
 
 COUNTY_NUM = "08"
 COUNTY_NAME = "Burleigh"

@@ -23,7 +23,6 @@ import json
 import time
 from pathlib import Path
 
-import requests
 from playwright.async_api import async_playwright
 
 # Reuse probe helpers from the main discovery script.

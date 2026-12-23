@@ -5,9 +5,10 @@ Compares the manually-maintained candidate master list against
 authoritative data scraped from the ND Secretary of State website.
 """
 
-import pandas as pd
 import re
 from collections import defaultdict
+
+import pandas as pd
 
 # ── Load data ──────────────────────────────────────────────────────────
 
@@ -63,7 +64,7 @@ def is_excluded_contest(name):
     return any(p in n for p in EXCLUDE_PATTERNS)
 
 sos = sos_raw[
-    (sos_raw['is_ballot_measure'] == False) &
+    (sos_raw['is_ballot_measure'].eq(False)) &
     (~sos_raw['contest_name'].apply(is_excluded_contest))
 ].copy()
 
@@ -211,7 +212,6 @@ def ml_match_keys(row):
     racename = str(row['racename']).strip()
     race_type = str(row['race_type']).strip()
     district = str(row['district']).strip()
-    county = str(row['county']).strip()
     type_loc = str(row['type_location']).strip()
 
     racename_lower = racename.lower()
@@ -853,29 +853,29 @@ print(f"  Matched to SOS:        {total_matched}")
 print(f"  Split races found (ML): {total_split}")
 print(f"  Missing from SOS:      {real_no_match} (+ {newspaper_no_match} newspaper/minutes excluded)")
 print(f"  VoteX values filled:   {votex_filled} candidate rows")
-print(f"")
+print("")
 print(f"ALL split races in SOS data ({len(all_splits)} total):")
 for _, r in all_splits.iterrows():
     print(f"  {r.county} | {r.contest_name} | sub={r.contest_sub_designation} | VFs={r.vote_for_count}")
-print(f"")
+print("")
 print(f"SOS contests (non-measure): {len(sos_df)}")
 print(f"  Matched to master list:   {len(matched_sos_indices)}")
 print(f"  Missing from master list: {len(unmatched_sos_indices)}")
-print(f"")
+print("")
 
 # Validation report status breakdown
-print(f"Validation report breakdown:")
+print("Validation report breakdown:")
 for status, count in validation_df['status'].value_counts().items():
     print(f"  {status}: {count}")
 
-print(f"\nCounties with most issues:")
+print("\nCounties with most issues:")
 issues = validation_df[validation_df['status'].isin(['missing_from_sos', 'split_race', 'candidate_count_mismatch'])]
 if len(issues) > 0:
     county_issues = issues.groupby('county').size().sort_values(ascending=False).head(10)
     for county, count in county_issues.items():
         print(f"  {county}: {count} issues")
 
-print(f"\nMissing from master list - top contest types:")
+print("\nMissing from master list - top contest types:")
 if len(missing_df) > 0:
     missing_types = missing_df['contest_name'].value_counts().head(10)
     for contest, count in missing_types.items():

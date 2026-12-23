@@ -191,7 +191,6 @@ def ml_candidate_keys(row):
     racename = str(row["racename"]).strip()
     race_type = str(row.get("race type", "")).strip()
     district = str(row.get("district", "")).strip()
-    county = str(row.get("county", "")).strip()
     type_loc = str(row["Type/Location"]).strip()
     rn_lower = racename.lower()
     rt_lower = race_type.lower()

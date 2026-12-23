@@ -13,7 +13,12 @@ from pathlib import Path
 import pandas as pd
 
 from diff_ballot_measures import (
-    CSV_PATH, MD_PATH, build_sos_records, load_sos, match, parse_markdown,
+    CSV_PATH,
+    MD_PATH,
+    build_sos_records,
+    load_sos,
+    match,
+    parse_markdown,
 )
 
 ROOT = Path(__file__).parent
@@ -60,7 +65,7 @@ def canonical_doc(sos_records):
 
 def audit_doc():
     df = pd.read_csv(CSV_PATH)
-    bm = df[df["is_ballot_measure"] == True].copy()
+    bm = df[df["is_ballot_measure"].eq(True)].copy()
     bm["candidates"] = bm["candidates"].fillna("")
 
     total_measure_rows = len(bm)

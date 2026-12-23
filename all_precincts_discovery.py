@@ -168,7 +168,7 @@ async def paginate_precincts_table(context, max_pages: int = 999) -> list[dict]:
     if total_pages:
         print(f"  Total pages in table: {total_pages} (will paginate up to {effective_max})")
     else:
-        print(f"  Could not read total page count, will use content-change detection")
+        print("  Could not read total page count, will use content-change detection")
 
     while page_num <= effective_max:
         html = await page.content()
@@ -255,7 +255,7 @@ def probe_precinct_id(sess: requests.Session, precinct_id: str) -> tuple[bool, s
     if "wheretovote.aspx" in final_url:
         return False, "session_expired"
     if "wheretovotedetail" not in final_url:
-        return False, f"unexpected_url"
+        return False, "unexpected_url"
 
     html = resp.text
     size = len(html)
@@ -402,7 +402,7 @@ async def main(args):
     OUTPUT_FILE.write_text(json.dumps(all_precincts, indent=2))
 
     elapsed_total = time.time() - start_time
-    print(f"\n=== Done ===")
+    print("\n=== Done ===")
     print(f"Total valid precinct IDs: {len(all_precincts)}")
     print(f"Total probes: {probe_count}")
     print(f"Time: {elapsed_total/60:.1f} minutes")
