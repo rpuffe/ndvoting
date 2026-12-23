@@ -199,7 +199,7 @@ def _real_disagreement(t_level, t_name, t_conf, c_level, c_name, c_conf) -> bool
 
 def main():
     df = pd.read_csv(CSV_IN)
-    bm = df[df["is_ballot_measure"] == True].copy()
+    bm = df[df["is_ballot_measure"].eq(True)].copy()
     bm["candidates"] = bm["candidates"].fillna("")
     bm["ballot_measure_title"] = bm["ballot_measure_title"].fillna(bm["contest_name"])
 

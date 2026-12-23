@@ -268,7 +268,7 @@ async def main(args):
         await browser.close()
 
     elapsed_total = time.time() - start_time
-    print(f"\n=== Done ===")
+    print("\n=== Done ===")
     print(f"Success: {success_count}")
     print(f"Failed:  {fail_count}")
     print(f"Time:    {elapsed_total/60:.1f} minutes")
